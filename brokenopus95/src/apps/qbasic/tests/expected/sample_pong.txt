@@ -1,0 +1,3 @@
+
+@@ STOPPED
+@ppm P6 320 200 255 sha1=d56658f45c092a1e48b6df2ad306effd9bf4445d

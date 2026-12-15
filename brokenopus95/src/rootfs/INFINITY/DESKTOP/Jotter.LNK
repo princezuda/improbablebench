@@ -1,0 +1,6 @@
+[Shortcut]
+name=Jotter
+target=C:\INFINITY\JOTTER.EXE
+args=
+dir=
+icon=builtin:jotter

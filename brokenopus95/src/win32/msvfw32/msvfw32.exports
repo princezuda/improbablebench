@@ -1,0 +1,12 @@
+; MSVFW32.DLL exports. @auto adds every WINAPI function defined here.
+@auto
+ICDecompress
+ICCompress
+ICDrawBegin
+ICDraw
+MCIWndCreateA
+MCIWndCreateW
+MCIWndCreate=MCIWndCreateA
+MCIWndRegisterClass
+GetOpenFileNamePreview=GetOpenFileNamePreviewA
+GetSaveFileNamePreview=GetSaveFileNamePreviewA

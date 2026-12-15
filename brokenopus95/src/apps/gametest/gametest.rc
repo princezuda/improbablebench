@@ -1,0 +1,35 @@
+/* menu and accelerators of the game test window: the shape of a mid-90s
+ * pinball game's menu bar (Game / Options / Help, function-key shortcuts) */
+#include <windows.h>
+
+1 MENU
+BEGIN
+    POPUP "&Game"
+    BEGIN
+        MENUITEM "&New Game\tF2", 101
+        MENUITEM "&Pause/Resume Game\tF3", 102
+        MENUITEM SEPARATOR
+        MENUITEM "&High Scores...", 103
+        MENUITEM "E&xit", 104
+    END
+    POPUP "&Options"
+    BEGIN
+        MENUITEM "&Full Screen\tF4", 201
+        MENUITEM "&Music", 202, CHECKED
+        MENUITEM "&Sounds", 203, CHECKED
+        MENUITEM "Players", 204, GRAYED
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&Help Topics", 301
+        MENUITEM "&About", 302
+    END
+END
+
+1 ACCELERATORS
+BEGIN
+    VK_F2, 101, VIRTKEY
+    VK_F3, 102, VIRTKEY
+    VK_F4, 201, VIRTKEY
+    VK_F1, 301, VIRTKEY
+END

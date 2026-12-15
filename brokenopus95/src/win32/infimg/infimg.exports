@@ -1,0 +1,5 @@
+; INFIMG.DLL exports (image codecs)
+InfImageLoadA
+InfImageLoadMemA
+InfImageSaveBmpA
+InfImageSavePngA

@@ -1,0 +1,4 @@
+name = DOSWIN.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32
+install = INFINITY\SYSTEM

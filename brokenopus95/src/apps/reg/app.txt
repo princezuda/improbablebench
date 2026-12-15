@@ -1,0 +1,4 @@
+name = REG.EXE
+subsystem = console
+imports = kernel32 advapi32
+install = INFINITY

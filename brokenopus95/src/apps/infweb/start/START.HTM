@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Infinity Web start page</title></head>
+<body bgcolor="#FFFFFF" text="#101010" link="#0033AA" vlink="#663399">
+<table width="100%" cellpadding="6" bgcolor="#008080"><tr><td>
+<font color="#FFFFFF" size="+2"><b>&#8734; Infinity Web</b></font><br>
+<font color="#E0FFFF">The web browser of Infinity 95</font>
+</td></tr></table>
+
+<h2>Start here</h2>
+<p>Type an address in the bar above and press <b>Enter</b>. A bare name such as
+<code>example.com</code> is tried as <code>http://example.com/</code>; <code>https://</code>
+addresses use the TLS 1.2 and 1.3 client built into WININET.</p>
+
+<ul>
+<li><a href="http://example.com/">http://example.com/</a> &mdash; a plain page over HTTP</li>
+<li><a href="https://example.com/">https://example.com/</a> &mdash; the same over TLS (the padlock in the status bar shows the protocol and certificate)</li>
+<li><a href="file:///C:/INFINITY/">file:///C:/INFINITY/</a> &mdash; browse the local disk</li>
+<li><a href="#keys">Keyboard shortcuts</a></li>
+</ul>
+
+<h2>What works</h2>
+<table border="1" cellpadding="4">
+<tr bgcolor="#E0E0E0"><th>Part</th><th>Support</th></tr>
+<tr><td>Protocols</td><td>http, https (TLS 1.2/1.3, certificate checks), file</td></tr>
+<tr><td>Pages</td><td>HTML 3.2-era markup: headings, paragraphs, lists, tables, forms shown read-only, <b>bold</b>, <i>italic</i>, <u>underline</u>, <code>code</code>, <font color="#AA0000">font colours</font></td></tr>
+<tr><td>Images</td><td>GIF, PNG, JPEG and BMP, loaded in the background</td></tr>
+<tr><td>Text</td><td>UTF-8, Latin-1 and the Windows code page, entities such as &copy; &eacute; &euro;</td></tr>
+<tr><td>Downloads</td><td>anything that is not a page is saved in <code>C:\INFINITY\WEB\DOWNLOADS</code></td></tr>
+</table>
+<p>Scripts and style sheets are not run; their text is skipped, so pages that need them
+show their plain content instead.</p>
+
+<h2><a name="keys">Keyboard shortcuts</a></h2>
+<table cellpadding="3">
+<tr><td><b>Alt+Left</b> / <b>Alt+Right</b></td><td>back / forward</td></tr>
+<tr><td><b>F5</b></td><td>reload</td></tr>
+<tr><td><b>Esc</b></td><td>stop</td></tr>
+<tr><td><b>Ctrl+L</b> or <b>Alt+D</b></td><td>go to the address bar</td></tr>
+<tr><td><b>Ctrl+F</b>, <b>F3</b></td><td>find on the page, find again</td></tr>
+<tr><td><b>Ctrl+O</b> / <b>Ctrl+S</b></td><td>open a local file / save the page</td></tr>
+<tr><td><b>Ctrl+U</b></td><td>view the page source</td></tr>
+<tr><td><b>Alt+Home</b></td><td>this start page</td></tr>
+</table>
+<hr>
+<p><font size="-1">Infinity 95. Every part of this browser, from the TCP/IP stack to the
+TLS cryptography and the HTML layout, is part of the system itself.</font></p>
+</body></html>

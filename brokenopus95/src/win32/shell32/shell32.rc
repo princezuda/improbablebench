@@ -1,0 +1,29 @@
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 4,0,0,950
+PRODUCTVERSION 4,0,0,950
+FILEFLAGSMASK 0x3F
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904E4"
+        BEGIN
+            VALUE "CompanyName", "Infinity 95\0"
+            VALUE "FileDescription", "Infinity 95 Shell library\0"
+            VALUE "FileVersion", "4.00.950\0"
+            VALUE "InternalName", "SHELL32\0"
+            VALUE "OriginalFilename", "SHELL32.DLL\0"
+            VALUE "ProductName", "Infinity 95\0"
+            VALUE "ProductVersion", "4.00.950\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1252
+    END
+END

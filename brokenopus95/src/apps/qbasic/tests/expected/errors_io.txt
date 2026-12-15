@@ -1,0 +1,36 @@
+Error 11 at line 0 
+after div
+Error 9 at line 0 
+after subscript
+Error 57 at line 0 
+after error 57
+  3.14 -2.50
+Total:  $1,234.50
+****42
+ +5.0 -5.0
+ 1.23E+04
+x
+abcd|
+sky is blue
+%123
+Name? Ada
+Two numbersx,4
+Redo from start
+Two numbers3,4
+Ada 7 
+Line: a line, with a comma
+[a line, with a comma]
+first line|quoted| 42  3.5  1  2  3 -1 
+lines 4 
+ 2 item2    3  54  2 
+ 5  8  1 
+hello  ***AA
+x  |  x|abc 65 B
+hEYYo
+ 12345 -99999  1.5  2.25 
+ 3.75 -.125 
+-1  7  4  1  0  3.141593 
+ 3 -3 -1  .5 -1  1  7  6 
+-1 -1  0 
+
+@@ END

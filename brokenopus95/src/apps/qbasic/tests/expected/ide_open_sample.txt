@@ -1,0 +1,27 @@
+@ide state=0 cursor=1:1
+|  File  Edit  View  Search  Run  Debug  Options                          Help
+|################################## SNAKE.BAS ###################################
+|#' SNAKE.BAS - Slither, a snake game for Infinity BASIC                        ?
+|#'                                                                             #
+|#' Steer with the arrow keys, eat the diamonds and do not bite the wall or     #
+|#' yourself. P pauses, Q quits. Every five diamonds the snake speeds up.       #
+|#                                                                              #
+|#DEFINT A-Z                                                                    #
+|#DECLARE SUB DrawArena ()                                                      #
+|#DECLARE SUB PlaceFood ()                                                      #
+|#DECLARE SUB ShowScore ()                                                      #
+|#DECLARE SUB Delay (secs!)                                                     #
+|#DECLARE FUNCTION PlayGame& ()                                                 #
+|#DECLARE SUB Center (row, text$, colr)                                         #
+|#                                                                              #
+|#CONST MAXLEN = 2000                                                           #
+|#CONST LEFTC = 2, RIGHTC = 79, TOPR = 3, BOTR = 24                             #
+|#                                                                              #
+|#DIM SHARED sx(MAXLEN), sy(MAXLEN)                                             #
+|#DIM SHARED grid(80, 25)                                                       ?
+|#?############################################################################?#
+|################################## Immediate ###################################
+|#                                                                              #
+|#                                                                              #
+| <Shift+F1=Help> <F6=Window> <F2=Subs> <F5=Run> <F8=Step>     #     00001:001
+@@ IDE DONE

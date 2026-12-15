@@ -1,0 +1,6 @@
+# Infinity BASIC environment (editor, interpreter, EXE compiler)
+name = QBASIC.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32
+install = INFINITY\QBASIC
+files = samples/*.bas INFINITY\QBASIC\SAMPLES

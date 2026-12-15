@@ -1,0 +1,118 @@
+; COMCTL32.DLL (common controls 4.00). The classic entry points keep their
+; ordinals, since applications import them by number.
+@2 MenuHelp
+@3 ShowHideMenuCtl
+@4 GetEffectiveClientRect
+@5 DrawStatusTextA
+@6 CreateStatusWindowA
+@7 CreateToolbar
+@8 CreateMappedBitmap
+@11 DPA_Merge
+@13 MakeDragList
+@14 LBItemFromPt
+@15 DrawInsert
+@16 CreateUpDownControl
+@17 InitCommonControls
+@71 Alloc
+@72 ReAlloc
+@73 Free
+@74 GetSize
+@233 Str_GetPtrA
+@234 Str_SetPtrA
+@235 Str_GetPtrW
+@236 Str_SetPtrW
+@320 DSA_Create
+@321 DSA_Destroy
+@322 DSA_GetItem
+@323 DSA_GetItemPtr
+@324 DSA_InsertItem
+@325 DSA_SetItem
+@326 DSA_DeleteItem
+@327 DSA_DeleteAllItems
+@328 DPA_Create
+@329 DPA_Destroy
+@330 DPA_Grow
+@331 DPA_Clone
+@332 DPA_GetPtr
+@333 DPA_GetPtrIndex
+@334 DPA_InsertPtr
+@335 DPA_SetPtr
+@336 DPA_DeletePtr
+@337 DPA_DeleteAllPtrs
+@338 DPA_Sort
+@339 DPA_Search
+@340 DPA_CreateEx
+@385 DPA_EnumCallback
+@386 DPA_DestroyCallback
+@387 DSA_EnumCallback
+@388 DSA_DestroyCallback
+@410 SetWindowSubclass
+@411 GetWindowSubclass
+@412 RemoveWindowSubclass
+@413 DefSubclassProc
+CreatePropertySheetPage=CreatePropertySheetPageA
+CreatePropertySheetPageA
+CreatePropertySheetPageW
+CreateStatusWindow=CreateStatusWindowA
+CreateStatusWindowW
+CreateToolbarEx
+DestroyPropertySheetPage
+DrawStatusText=DrawStatusTextA
+DrawStatusTextW
+FlatSB_EnableScrollBar
+FlatSB_GetScrollInfo
+FlatSB_GetScrollPos
+FlatSB_GetScrollProp
+FlatSB_GetScrollRange
+FlatSB_SetScrollInfo
+FlatSB_SetScrollPos
+FlatSB_SetScrollProp
+FlatSB_SetScrollRange
+FlatSB_ShowScrollBar
+ImageList_Add
+ImageList_AddIcon
+ImageList_AddMasked
+ImageList_BeginDrag
+ImageList_Copy
+ImageList_Create
+ImageList_Destroy
+ImageList_DragEnter
+ImageList_DragLeave
+ImageList_DragMove
+ImageList_DragShowNolock
+ImageList_Draw
+ImageList_DrawEx
+ImageList_DrawIndirect
+ImageList_Duplicate
+ImageList_EndDrag
+ImageList_GetBkColor
+ImageList_GetDragImage
+ImageList_GetFlags
+ImageList_GetIcon
+ImageList_GetIconSize
+ImageList_GetImageCount
+ImageList_GetImageInfo
+ImageList_GetImageRect
+ImageList_LoadImage=ImageList_LoadImageA
+ImageList_LoadImageA
+ImageList_LoadImageW
+ImageList_Merge
+ImageList_Read
+ImageList_Remove
+ImageList_Replace
+ImageList_ReplaceIcon
+ImageList_SetBkColor
+ImageList_SetDragCursorImage
+ImageList_SetFilter
+ImageList_SetFlags
+ImageList_SetIconSize
+ImageList_SetImageCount
+ImageList_SetOverlayImage
+ImageList_Write
+InitCommonControlsEx
+InitializeFlatSB
+PropertySheet=PropertySheetA
+PropertySheetA
+PropertySheetW
+UninitializeFlatSB
+_TrackMouseEvent

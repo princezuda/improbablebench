@@ -1,0 +1,4 @@
+name = CDTEST.EXE
+subsystem = windows
+imports = kernel32 user32 winmm
+install = INFINITY\SYSTEM

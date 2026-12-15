@@ -1,0 +1,2 @@
+; VERSION.DLL exports: every WINAPI function defined here.
+@auto

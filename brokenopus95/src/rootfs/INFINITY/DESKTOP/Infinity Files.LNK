@@ -1,0 +1,6 @@
+[Shortcut]
+name=Infinity Files
+target=C:\INFINITY\FILES.EXE
+args=
+dir=
+icon=builtin:files

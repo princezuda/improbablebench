@@ -1,0 +1,43 @@
+total 45  1  5 
+count 1 
+count 2 
+trapped 6 
+x%= 32767 
+trapped 6 
+ 5             0             0            -6            -5 
+ 5 
+-1            -1             0 
+ 1E+20         1D+20        -.000123       123456.7      .1428571428571428 
+ .0025 
+ 32768         131072        3             3.5           3 
+-2            -4             1000000       .3333333      .3333333432674408 
+Hello, World 12  8 WorldWorld
+-----   |-7 0
+ 97 a1000100 1000 -.5 
+abXYef
+[ab    ] 6 
+[left  ]
+[    rt]
+1,"two",3.5,-4
+%1,234,567.89
+$ 12.35
+ 1.50-
+Item Widge costs   $9.50
+!12
+lt15 20-30 20-30 else
+ 11  21  31 
+evenfoureven
+ 1  .75  .5  .25  0 
+one two three
+ 1  2 -3  16 [  padded  ][unquoted text]
+second first
+ 2  1 
+ 0 
+-1 
+ 10 - 8 :
+ 65  65  30 
+ 2  1 
+-1 
+done
+
+@@ END

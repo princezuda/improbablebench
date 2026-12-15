@@ -1,0 +1,4 @@
+; ADVAPI32.DLL exports. @auto adds every WINAPI function defined here.
+@auto
+SystemFunction036
+RtlGenRandom=SystemFunction036

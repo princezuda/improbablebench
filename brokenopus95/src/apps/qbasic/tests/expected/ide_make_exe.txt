@@ -1,0 +1,53 @@
+@ide state=0 cursor=1:1
+|  File  Edit  View  Search  Run  Debug  Options                          Help
+|################################## PROCS.BAS ###################################
+|#DECLARE SUB Swapper (a AS INTEGER, b AS INTEGER)                              ?
+|#DECLARE FUNCTION Fact& (n AS INTEGER)                                         #
+|#DECLARE FUNCTION Greet$ (n$)                                                  #
+|#DEFINT A-Z                                                                    #
+|#TYPE PointT                                                                   #
+|#  x AS INTEGER                                                                #
+|#  y AS INTEGER                                                                #
+|#  label AS STRING * 5 ############ Make EXE ############                      #
+|#END TYPE              #                                #                      #
+|#CONST PI = 3.14159, MA#            Created             #                      #
+|#DIM SHARED total AS LO#            made.exe            #                      #
+|#DIM p AS PointT, pts(1##################################                      #
+|#p.x = 3: p.y = 4: p.la#             < OK >             #                      #
+|#PRINT p.x; p.y; "["; p##################################                      #
+|#FOR i = 1 TO 3                                                                #
+|#  pts(i).x = i * 10: pts(i).y = i * i                                         #
+|#NEXT                                                                          #
+|#PRINT pts(2).x; pts(3).y                                                      ?
+|#?############################################################################?#
+|################################## Immediate ###################################
+|#                                                                              #
+|#                                                                              #
+| <Shift+F1=Help> <F6=Window> <F2=Subs> <F5=Run> <F8=Step>     #     00001:001
+@@ IDE DONE
+made.exe exists: True
+ 3  4 [home ]
+ 20  9 
+ 2  1 
+ 1  1 
+ 3628800 
+Hello, Ada!
+ 14  10  2  0 
+call 1 
+call 2 
+total 12 
+twelve or thirteen
+B or C
+in gosub
+back
+three
+n= 3 
+n= 0 
+n= 4 
+hello, world 42  3.5 
+ 81 
+five 5 
+ 2  7 []
+ 6.28318 
+
+@@ END

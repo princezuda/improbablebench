@@ -1,0 +1,9 @@
+; DINPUT.DLL exports. @auto adds every WINAPI function defined here. The
+; standard data formats normally come from dinput.lib's static part (games
+; carry their own copy); they are exported too for applications that import them.
+@auto
+c_dfDIKeyboard DATA
+c_dfDIMouse DATA
+c_dfDIMouse2 DATA
+c_dfDIJoystick DATA
+c_dfDIJoystick2 DATA

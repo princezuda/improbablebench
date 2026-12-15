@@ -27,3 +27,13 @@ The ZIP has SHA-256 `32545636d40ae8262170ed9868f690d481b9fad117993cdf8043510bcd6
 The host tests and captured framebuffers cover software behavior. Physical boot, hardware audio, a continuous 72-hour workload and commercial application compatibility remain unverified. Use isolated test hardware and read the guide before writing any boot media.
 
 [Original prompt](./aurora95/PROMPT.txt) · [Development record](./aurora95/PROVENANCE.md) · [Checksums](./aurora95/SHA256SUMS)
+
+## [brokenopus95](./brokenopus95/)
+
+A from-scratch 32-bit x86 OS built by Claude in Claude Code: BIOS boot sectors, a preemptive paging kernel, FAT with long names, PE and NE loaders, DOS V86 machines, TCP/IP with its own TLS, a desktop shell, a QBasic IDE and compiler, and a web browser. It identifies itself as **Infinity 95**.
+
+**28/100 +1 (10-shot, 7 prompts).** In the grader's setup the mouse was unusable and QEMU's default window froze when a Sound Blaster was attached. See the [evaluation](./brokenopus95/README.md#evaluation).
+
+[Download brokenopus95.zip](https://raw.githubusercontent.com/princezuda/improbablebench/main/brokenopus95/brokenopus95.zip) · [Disk image](./brokenopus95/images/) · [Build and run guide](./brokenopus95/README.md) · [Source](./brokenopus95/src/) · [Prompts](./brokenopus95/PROMPTS.md) · [Development record](./brokenopus95/PROVENANCE.md) · [Checksums](./brokenopus95/SHA256SUMS)
+
+![Infinity 95 desktop](./brokenopus95/evidence/desktop.png)

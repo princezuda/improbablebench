@@ -1,0 +1,4 @@
+name = PROMPT.EXE
+subsystem = console
+imports = kernel32
+install = INFINITY

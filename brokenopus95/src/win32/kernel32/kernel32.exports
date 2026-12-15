@@ -1,0 +1,12 @@
+; KERNEL32.DLL exports. @auto adds every WINAPI function defined here.
+@auto
+RtlUnwind
+InfProcessStartup
+InfThreadStartup
+InfExceptionDispatcher
+GetEnvironmentStringsA=GetEnvironmentStrings
+InterlockedIncrement=k32_InterlockedIncrement
+InterlockedDecrement=k32_InterlockedDecrement
+InterlockedExchange=k32_InterlockedExchange
+InterlockedExchangeAdd=k32_InterlockedExchangeAdd
+InterlockedCompareExchange=k32_InterlockedCompareExchange

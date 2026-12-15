@@ -1,0 +1,66 @@
+> print "hello";x
+PRINT "hello";x
+OK
+> for i=1 to 10 step 2
+FOR i=1 TO 10 STEP 2
+OK
+> if a then b=1 else b=2
+IF a THEN b=1 ELSE b=2
+OK
+> for i = 1 to
+FOR i = 1 TO
+Expected: expression
+> x = (1 + 2
+x = (1 + 2
+Expected: )
+> open "f" for output as #1
+OPEN "f" FOR OUTPUT AS #1
+OK
+> line (0,0)-(10,10),4,bf
+LINE (0,0)-(10,10),4,BF
+OK
+> select case x
+SELECT CASE x
+OK
+> print using "##.##"; y
+PRINT USING "##.##"; y
+OK
+> goto
+GOTO
+Expected: label or line number
+> x = 5 +
+x = 5 +
+Expected: expression
+> dim a(10) as integer, b$
+DIM a(10) AS INTEGER, b$
+OK
+> call absolute(0)
+CALL ABSOLUTE(0)
+OK
+> mid$(a$, 2) = "x"
+MID$(a$, 2) = "x"
+OK
+> next i, j
+NEXT i, j
+OK
+> loop until done
+LOOP UNTIL done
+OK
+> x = 1 : : y = 2
+x = 1 : : y = 2
+OK
+> ? 1
+PRINT 1
+OK
+> if x then ?"y" else ? 2
+IF x THEN PRINT "y" ELSE PRINT 2
+OK
+> line (0,0)-(5,5),,b: print a,bf
+LINE (0,0)-(5,5),,B: PRINT a,bf
+OK
+> bf = b + 1
+bf = b + 1
+OK
+> x = 32768%
+x = 32768%
+Overflow

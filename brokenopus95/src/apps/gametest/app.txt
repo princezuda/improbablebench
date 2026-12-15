@@ -1,0 +1,4 @@
+name = GAMETEST.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32 advapi32 winmm dsound ddraw dinput
+install = INFINITY\SYSTEM

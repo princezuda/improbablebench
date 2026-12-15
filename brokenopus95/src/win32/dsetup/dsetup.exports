@@ -1,0 +1,5 @@
+; DSETUP.DLL exports
+@auto
+DirectXSetup=DirectXSetupA
+DirectXDeviceDriverSetup=DirectXDeviceDriverSetupA
+DirectXRegisterApplication=DirectXRegisterApplicationA

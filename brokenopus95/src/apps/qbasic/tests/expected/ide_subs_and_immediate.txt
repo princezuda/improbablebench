@@ -1,0 +1,28 @@
+ 42 
+@ide state=2 cursor=1:1
+|  File  Edit  View  Search  Run  Debug  Options                          Help
+|################################## PROCS.BAS ###################################
+|#DECLARE SUB Swapper (a AS INTEGER, b AS INTEGER)                              ?
+|#DECLARE FUNCTION Fact& (n AS INTEGER)                                         #
+|#DECLARE FUNCTION Greet$ (n$)                                                  #
+|#DEFINT A-Z                                                                    #
+|#TYPE PointT                                                                   #
+|#  x AS INTEGER                                                                #
+|#  y AS INTEGER                                                                #
+|#  label AS STRING * 5                                                         #
+|#END TYPE                                                                      #
+|#CONST PI = 3.14159, MAXN = 10                                                 #
+|#DIM SHARED total AS LONG                                                      #
+|#DIM p AS PointT, pts(1 TO 3) AS PointT                                        #
+|#p.x = 3: p.y = 4: p.label = "home"                                            #
+|#PRINT p.x; p.y; "["; p.label; "]"                                             #
+|#FOR i = 1 TO 3                                                                #
+|#  pts(i).x = i * 10: pts(i).y = i * i                                         #
+|#NEXT                                                                          #
+|#PRINT pts(2).x; pts(3).y                                                      ?
+|#?############################################################################?#
+|################################## Immediate ###################################
+|#print 6*7                                                                     #
+|#                                                                              #
+| <Shift+F1=Help> <F6=Window> <F2=Subs> <F5=Run> <F8=Step>     #     00001:001
+@@ IDE DONE

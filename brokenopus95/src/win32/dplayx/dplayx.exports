@@ -1,0 +1,3 @@
+; DPLAYX.DLL exports
+@auto
+DirectPlayEnumerate=DirectPlayEnumerateA

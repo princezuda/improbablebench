@@ -1,0 +1,4 @@
+name = NETTEST.EXE
+subsystem = windows
+imports = kernel32 user32 wsock32 wininet
+install = INFINITY\SYSTEM

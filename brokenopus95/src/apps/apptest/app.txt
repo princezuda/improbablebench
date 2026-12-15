@@ -1,0 +1,5 @@
+# opt-in application test launcher (runs when C:\INFINITY\APPTEST.CFG exists)
+name = APPTEST.EXE
+subsystem = windows
+imports = kernel32 user32
+install = INFINITY\SYSTEM

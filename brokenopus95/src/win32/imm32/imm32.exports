@@ -1,0 +1,2 @@
+; IMM32 exports: every WINAPI function defined here.
+@auto

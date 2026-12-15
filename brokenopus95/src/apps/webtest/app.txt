@@ -1,0 +1,4 @@
+name = WEBTEST.EXE
+subsystem = windows
+imports = kernel32 user32 wininet
+install = INFINITY\SYSTEM

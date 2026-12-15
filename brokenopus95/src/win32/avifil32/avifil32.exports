@@ -1,0 +1,14 @@
+; AVIFIL32.DLL exports. @auto adds every WINAPI function defined here.
+@auto
+AVISaveA
+AVISaveW
+AVISave=AVISaveA
+AVISaveV=AVISaveVA
+AVIFileOpen=AVIFileOpenA
+AVIFileInfo=AVIFileInfoA
+AVIFileCreateStream=AVIFileCreateStreamA
+AVIStreamInfo=AVIStreamInfoA
+AVIStreamOpenFromFile=AVIStreamOpenFromFileA
+AVIBuildFilter=AVIBuildFilterA
+EditStreamSetInfo=EditStreamSetInfoA
+EditStreamSetName=EditStreamSetNameA

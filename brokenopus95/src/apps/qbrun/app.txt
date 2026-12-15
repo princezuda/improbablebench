@@ -1,0 +1,5 @@
+# Infinity BASIC runtime stub: Make EXE appends compiled programs to a copy
+name = QBRUN.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32
+install = INFINITY\QBASIC

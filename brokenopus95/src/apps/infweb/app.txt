@@ -1,0 +1,5 @@
+name = WEB.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32 wininet
+install = INFINITY
+files = start/*.HTM INFINITY\WEB

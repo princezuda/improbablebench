@@ -1,0 +1,89 @@
+; SHELL32.DLL exports.
+; The numbered entries keep the Windows 95 ordinals (programs import some of
+; them by ordinal only: ILFree 155, SHFree 195...); the ordinal forms that take
+; a string are the ANSI ones, as on Windows 95. They must come before @auto.
+@2 SHChangeNotifyRegister
+@4 SHChangeNotifyDeregister
+@5 SHChangeNotifyUpdateEntryList
+@15 ILGetDisplayName
+@16 ILFindLastID
+@17 ILRemoveLastID
+@18 ILClone
+@19 ILCloneFirst
+@20 ILGlobalClone
+@21 ILIsEqual
+@23 ILIsParent
+@24 ILFindChild
+@25 ILCombine
+@28 SHILCreateFromPath
+@29 PathIsRoot=PathIsRootA
+@30 PathBuildRoot=PathBuildRootA
+@31 PathFindExtension=PathFindExtensionA
+@32 PathAddBackslash=PathAddBackslashA
+@33 PathRemoveBlanks=PathRemoveBlanksA
+@34 PathFindFileName=PathFindFileNameA
+@35 PathRemoveFileSpec=PathRemoveFileSpecA
+@36 PathAppend=PathAppendA
+@37 PathCombine=PathCombineA
+@38 PathStripPath=PathStripPathA
+@39 PathIsUNC=PathIsUNCA
+@40 PathIsRelative=PathIsRelativeA
+@41 IsLFNDriveA
+@42 IsLFNDriveW
+@45 PathFileExists=PathFileExistsA
+@46 PathMatchSpec=PathMatchSpecA
+@52 PathGetArgs=PathGetArgsA
+@55 PathQuoteSpaces=PathQuoteSpacesA
+@56 PathUnquoteSpaces=PathUnquoteSpacesA
+@57 PathGetDriveNumber=PathGetDriveNumberA
+@61 RunFileDlg
+@63 GetFileNameFromBrowse
+@64 DriveType
+@65 InvalidateDriveType
+@66 IsNetDrive
+@71 Shell_GetImageLists
+@72 Shell_GetCachedImageIndex
+@77 SHMapPIDLToSystemImageListIndex
+@96 StrRetToStrN=StrRetToStrNA
+@100 SHRestricted
+@119 IsLFNDrive
+@152 ILGetSize
+@153 ILGetNext
+@154 ILAppendID
+@155 ILFree
+@156 ILGlobalFree
+@157 ILCreateFromPath
+@159 PathIsDirectory=PathIsDirectoryA
+@162 SHSimpleIDListFromPath
+@164 Win32DeleteFile
+@165 SHCreateDirectory
+@175 SHGetSpecialFolderPath
+@176 SHSetInstanceExplorer
+@181 RegisterShellHook
+@183 ShellMessageBoxA
+@189 ILCreateFromPathA
+@190 ILCreateFromPathW
+@195 SHFree
+@196 SHAlloc
+@auto
+; the string helpers SHELL32 has always exported (shlcore.c)
+StrChrA
+StrChrW
+StrChrIA
+StrChrIW
+StrRChrA
+StrRChrW
+StrRChrIA
+StrRChrIW
+StrStrA
+StrStrW
+StrStrIA
+StrStrIW
+StrRStrIA
+StrRStrIW
+StrCmpNA
+StrCmpNW
+StrCmpNIA
+StrCmpNIW
+StrCpyNW
+StrNCpyW=StrCpyNW

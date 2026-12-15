@@ -1,0 +1,6 @@
+; USER32.DLL exports. @auto adds every WINAPI function defined here.
+@auto
+wsprintfA
+wsprintfW
+GetNextWindow=GetWindow
+CallMsgFilter=CallMsgFilterA

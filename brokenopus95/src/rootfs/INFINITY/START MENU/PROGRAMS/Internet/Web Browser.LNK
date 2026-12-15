@@ -1,0 +1,6 @@
+[Shortcut]
+name=Web Browser
+target=C:\INFINITY\WEB.EXE
+args=
+dir=
+icon=builtin:web

@@ -1,0 +1,4 @@
+name = ATTRIB.EXE
+subsystem = console
+imports = kernel32
+install = INFINITY\COMMAND

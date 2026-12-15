@@ -1,0 +1,4 @@
+name = FAULTTEST.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32 ws2_32
+install = INFINITY\SYSTEM

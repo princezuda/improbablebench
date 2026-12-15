@@ -1,0 +1,28 @@
+@screen mode=0 80x25
+|Thanks for playing Slither.
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+@@ END

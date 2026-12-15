@@ -1,0 +1,6 @@
+[Shortcut]
+name=Infinity BASIC
+target=C:\INFINITY\QBASIC\QBASIC.EXE
+args=
+dir=C:\INFINITY\QBASIC
+icon=builtin:basic

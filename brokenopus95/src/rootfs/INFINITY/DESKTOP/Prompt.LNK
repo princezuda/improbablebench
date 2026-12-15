@@ -1,0 +1,6 @@
+[Shortcut]
+name=∞ Prompt
+target=C:\INFINITY\PROMPT.EXE
+args=
+dir=C:\
+icon=builtin:prompt

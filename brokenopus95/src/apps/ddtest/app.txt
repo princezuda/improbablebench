@@ -1,0 +1,4 @@
+name = DDTEST.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32 ddraw wing32 dinput
+install = INFINITY\SYSTEM

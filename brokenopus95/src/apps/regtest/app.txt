@@ -1,0 +1,4 @@
+name = REGTEST.EXE
+subsystem = windows
+imports = kernel32 advapi32
+install = INFINITY\SYSTEM

@@ -1,0 +1,5 @@
+# boot-time test of Infinity BASIC: runs when C:\INFINITY\QBTEST.CFG exists
+name = QBTEST.EXE
+subsystem = windows
+imports = kernel32 user32
+install = INFINITY\SYSTEM

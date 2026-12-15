@@ -1,0 +1,6 @@
+cd \TESTS
+dir /w
+prompt [$p]$g
+cd ..
+set PATHEXT
+exit 3

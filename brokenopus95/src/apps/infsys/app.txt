@@ -1,0 +1,4 @@
+name = INFSYS.EXE
+subsystem = windows
+imports = kernel32 user32
+install = INFINITY\SYSTEM

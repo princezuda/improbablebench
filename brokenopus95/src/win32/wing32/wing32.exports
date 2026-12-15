@@ -1,0 +1,11 @@
+; WING32.DLL exports, with the ordinals of the original WinG 1.0 DLL.
+@1001 WinGCreateDC
+@1002 WinGRecommendDIBFormat
+@1003 WinGCreateBitmap
+@1004 WinGGetDIBPointer
+@1005 WinGGetDIBColorTable
+@1006 WinGSetDIBColorTable
+@1007 WinGCreateHalftonePalette
+@1008 WinGCreateHalftoneBrush
+@1009 WinGStretchBlt
+@1010 WinGBitBlt

@@ -1,0 +1,2 @@
+; WININET.DLL exports (the http:// subset). @auto adds every WINAPI function.
+@auto

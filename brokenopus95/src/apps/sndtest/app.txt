@@ -1,0 +1,4 @@
+name = SNDTEST.EXE
+subsystem = windows
+imports = kernel32 winmm dsound msacm32
+install = INFINITY

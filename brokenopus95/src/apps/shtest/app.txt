@@ -1,0 +1,6 @@
+# Shell-side DLL self test (SHELL32, SHLWAPI, OLE32, OLEAUT32, VERSION, LZ32,
+# MPR, WINSPOOL, IMM32, CTL3D32). Runs at boot when C:\INFINITY\SHTEST.CFG exists.
+name = SHTEST.EXE
+subsystem = windows
+imports = kernel32 user32 gdi32 shell32 shlwapi ole32 oleaut32 version lz32 mpr winspool imm32 ctl3d32
+install = INFINITY\SYSTEM

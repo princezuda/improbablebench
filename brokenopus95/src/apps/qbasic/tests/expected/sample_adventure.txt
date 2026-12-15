@@ -1,0 +1,97 @@
+THE KEEPER'S LAMP
+The lighthouse is dark and a ship is due tonight. Type HELP for commands.
+
+Rocky Beach
+Waves hiss over black stones. A path climbs north to the lighthouse and a 
+boathouse stands to the east.
+You see a soggy chart of the coast.
+
+> look
+Rocky Beach
+Waves hiss over black stones. A path climbs north to the lighthouse and a 
+boathouse stands to the east.
+You see a soggy chart of the coast.
+
+> n
+Lighthouse Door
+A heavy oak door blocks the tower. A small garden lies to the west.
+
+> open door
+It is locked.
+
+> s
+Rocky Beach
+Waves hiss over black stones. A path climbs north to the lighthouse and a 
+boathouse stands to the east.
+You see a soggy chart of the coast.
+
+> e
+Boathouse
+Nets and oars hang from the rafters. It smells of tar and salt.
+You see a brass key, green with age.
+
+> take key
+Taken.
+
+> w
+Rocky Beach
+Waves hiss over black stones. A path climbs north to the lighthouse and a 
+boathouse stands to the east.
+You see a soggy chart of the coast.
+
+> n
+Lighthouse Door
+A heavy oak door blocks the tower. A small garden lies to the west.
+
+> open door
+The key turns with a groan and the door swings open.
+
+> w
+Keeper's Garden
+Wind-bent herbs grow between stones. A trapdoor leads down into a cellar.
+You see a tin of matches, still dry.
+
+> take matches
+Taken.
+
+> d
+Cellar
+Cool and damp. Shelves of jars line the walls.
+You see a can of lamp oil.
+
+> take oil
+Taken.
+
+> i
+You carry:
+  a brass key, green with age
+  a can of lamp oil
+  a tin of matches, still dry
+
+> u
+Keeper's Garden
+Wind-bent herbs grow between stones. A trapdoor leads down into a cellar.
+
+> e
+Lighthouse Door
+A heavy oak door blocks the tower. A small garden lies to the west.
+
+> n
+Tower Stairs
+An iron staircase spirals upwards into the dark.
+You see a note: 'Oil first, then flame. - K.'.
+
+> u
+Lamp Room
+The great lens sits cold in the middle of the room. A ladder goes up to the 
+gallery.
+You see the great lens, far too heavy to move.
+
+> light lamp
+You pour in the oil and strike a match. The lamp roars into light and the
+great lens throws its beam across the sea. Far out, the ship turns safely.
+
+You win in 19 moves.
+Goodbye.
+
+@@ END

@@ -1,0 +1,29 @@
+@@ MADE {tmp}/PROCS.EXE 11322 bytes
+stub 4098 bytes, exe 11322 bytes, starts with stub: True
+packed output identical to interpreted output: True
+ 3  4 [home ]
+ 20  9 
+ 2  1 
+ 1  1 
+ 3628800 
+Hello, Ada!
+ 14  10  2  0 
+call 1 
+call 2 
+total 12 
+twelve or thirteen
+B or C
+in gosub
+back
+three
+n= 3 
+n= 0 
+n= 4 
+hello, world 42  3.5 
+ 81 
+five 5 
+ 2  7 []
+ 6.28318 
+
+@@ END
+@@ no embedded program

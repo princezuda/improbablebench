@@ -1,0 +1,37 @@
+#include <winver.h>
+
+/* an icon so ExtractIcon has an executable to read from */
+1 ICON "../../win32/shell32/icons/sh02.ico"
+
+/* LZ32 test data made by mkszdd.py */
+100 RCDATA "lztest.tx_"
+101 RCDATA "lztest.txt"
+102 RCDATA "lzkwaj.tx_"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,2,3,4
+PRODUCTVERSION 4,0,0,950
+FILEFLAGSMASK 0x3F
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904E4"
+        BEGIN
+            VALUE "CompanyName", "Infinity 95\0"
+            VALUE "FileDescription", "Shell components self test\0"
+            VALUE "FileVersion", "1.2.3.4\0"
+            VALUE "InternalName", "SHTEST\0"
+            VALUE "OriginalFilename", "SHTEST.EXE\0"
+            VALUE "ProductName", "Infinity 95 Shell Test\0"
+            VALUE "ProductVersion", "4.00.950\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1252
+    END
+END

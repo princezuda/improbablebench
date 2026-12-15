@@ -1,0 +1,4 @@
+name = PING.EXE
+subsystem = console
+imports = kernel32 ws2_32
+install = INFINITY\SYSTEM

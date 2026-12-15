@@ -1,0 +1,4 @@
+name = FLOPPYTEST.EXE
+subsystem = windows
+imports = kernel32
+install = INFINITY\SYSTEM

@@ -1,0 +1,18 @@
+; GDI32.DLL exports. @auto adds every WINAPI function defined here.
+@auto
+GetTextColor
+SetTextColor
+GetBkColor
+SetBkColor
+GetBkMode
+SetBkMode
+GetROP2
+SetROP2
+GetPolyFillMode
+SetPolyFillMode
+GetStretchBltMode
+SetStretchBltMode
+GetTextCharacterExtra
+SetTextCharacterExtra
+GetArcDirection
+SetArcDirection

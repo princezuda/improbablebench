@@ -1,0 +1,265 @@
+Infinity 95 LZ32 expansion test
+===============================
+
+000: golf foxtrot bravo foxtrot juliet
+001: foxtrot bravo bravo delta alpha golf hotel charlie juliet
+002: echo foxtrot alpha alpha delta echo
+003: delta golf foxtrot juliet
+004: india hotel charlie
+005: juliet hotel foxtrot juliet
+006: charlie juliet charlie
+007: delta echo bravo charlie charlie foxtrot
+008: alpha india hotel juliet
+009: hotel alpha bravo
+010: echo alpha foxtrot echo
+011: hotel juliet india juliet echo juliet echo
+012: charlie alpha hotel
+013: bravo golf foxtrot delta
+014: india golf alpha charlie golf alpha india india
+015: foxtrot delta golf alpha hotel hotel charlie
+016: golf foxtrot alpha hotel
+017: hotel foxtrot delta
+018: alpha hotel delta echo alpha delta foxtrot bravo
+019: bravo charlie bravo hotel india charlie echo alpha
+020: charlie foxtrot golf
+021: foxtrot juliet delta alpha alpha alpha golf
+022: echo delta juliet bravo india charlie hotel
+023: delta echo foxtrot echo juliet delta echo
+024: alpha india golf hotel
+025: hotel alpha foxtrot echo india delta
+026: golf echo bravo bravo golf
+027: foxtrot foxtrot echo delta hotel juliet bravo hotel echo
+028: echo echo echo echo
+029: foxtrot echo foxtrot delta echo juliet india
+030: alpha alpha hotel hotel foxtrot
+031: delta juliet charlie bravo delta
+032: echo bravo bravo delta golf delta echo
+033: delta hotel alpha india
+034: golf juliet golf
+035: juliet india hotel foxtrot
+036: echo juliet delta hotel india hotel foxtrot golf
+037: hotel delta foxtrot juliet delta hotel foxtrot
+038: golf hotel foxtrot alpha hotel
+039: juliet golf delta
+040: charlie charlie charlie alpha
+041: bravo india echo golf echo
+042: golf echo alpha
+043: juliet delta echo echo alpha foxtrot foxtrot juliet juliet
+044: charlie alpha foxtrot delta golf echo echo bravo alpha
+045: juliet charlie foxtrot delta golf foxtrot
+046: charlie echo echo bravo delta alpha india
+047: bravo foxtrot india charlie echo echo
+048: alpha delta echo echo alpha hotel delta golf juliet
+049: hotel foxtrot alpha golf juliet delta foxtrot
+050: india delta charlie alpha golf
+051: hotel echo delta echo bravo golf
+052: charlie foxtrot echo bravo delta bravo
+053: hotel delta juliet charlie juliet india charlie golf charlie
+054: charlie juliet india charlie juliet echo bravo
+055: foxtrot india bravo
+056: golf alpha hotel juliet delta golf juliet delta
+057: delta charlie golf delta charlie alpha charlie juliet hotel
+058: india india hotel juliet echo bravo
+059: hotel juliet juliet hotel alpha bravo delta charlie charlie
+060: alpha golf foxtrot bravo golf juliet bravo delta
+061: foxtrot echo delta juliet
+062: charlie echo delta alpha india hotel
+063: hotel hotel foxtrot
+064: alpha delta charlie golf hotel alpha india charlie alpha
+065: juliet juliet charlie hotel echo alpha foxtrot alpha
+066: golf juliet delta alpha
+067: hotel echo golf
+068: alpha bravo foxtrot
+069: hotel delta charlie foxtrot india golf hotel foxtrot juliet
+070: alpha foxtrot juliet juliet bravo charlie juliet
+071: hotel charlie charlie bravo foxtrot juliet echo
+072: golf alpha golf hotel echo golf echo
+073: bravo india charlie hotel alpha alpha
+074: alpha charlie echo golf delta
+075: hotel juliet delta golf hotel
+076: alpha golf echo golf hotel
+077: bravo golf alpha foxtrot golf charlie golf
+078: golf charlie hotel alpha golf juliet hotel delta alpha
+079: hotel hotel juliet delta foxtrot delta juliet hotel
+080: alpha delta bravo india charlie foxtrot
+081: foxtrot bravo alpha bravo hotel echo juliet hotel charlie
+082: echo foxtrot echo alpha foxtrot
+083: foxtrot alpha charlie golf
+084: echo juliet juliet
+085: delta foxtrot alpha golf hotel charlie
+086: charlie juliet golf juliet golf alpha alpha foxtrot
+087: bravo alpha charlie foxtrot alpha hotel juliet
+088: alpha india bravo golf
+089: foxtrot golf charlie
+090: echo alpha india
+091: bravo hotel delta hotel alpha india bravo alpha foxtrot
+092: charlie alpha bravo hotel india
+093: foxtrot echo alpha foxtrot alpha
+094: alpha alpha charlie bravo charlie
+095: foxtrot delta foxtrot echo golf
+096: alpha delta alpha bravo golf alpha
+097: delta hotel foxtrot alpha
+098: charlie bravo foxtrot alpha hotel india charlie alpha delta
+099: hotel echo echo
+100: golf delta golf delta charlie golf hotel juliet
+101: delta foxtrot echo juliet delta charlie
+102: golf hotel alpha
+103: bravo alpha golf hotel foxtrot
+104: alpha india juliet delta golf delta echo
+105: delta charlie hotel echo
+106: india india delta charlie alpha india
+107: bravo hotel hotel
+108: india charlie echo
+109: foxtrot echo echo delta echo
+110: golf charlie foxtrot india juliet juliet india india
+111: bravo foxtrot delta juliet
+112: golf foxtrot delta bravo foxtrot juliet
+113: bravo delta bravo alpha
+114: golf juliet juliet india echo delta
+115: foxtrot alpha alpha foxtrot juliet charlie
+116: alpha bravo bravo foxtrot juliet
+117: foxtrot juliet golf india golf echo alpha bravo bravo
+118: golf hotel juliet
+119: hotel charlie echo golf alpha golf echo
+120: charlie charlie golf hotel foxtrot foxtrot india hotel india
+121: bravo india delta juliet delta
+122: echo alpha golf charlie juliet golf juliet charlie
+123: hotel juliet echo
+124: echo echo golf delta foxtrot juliet bravo
+125: foxtrot echo india
+126: charlie echo india echo foxtrot
+127: hotel hotel alpha delta golf charlie bravo india
+128: golf foxtrot bravo delta golf hotel
+129: juliet juliet hotel juliet echo echo foxtrot echo golf
+130: india delta golf alpha
+131: delta golf foxtrot delta golf delta
+132: golf delta echo delta
+133: delta foxtrot bravo foxtrot india
+134: alpha foxtrot echo echo foxtrot
+135: foxtrot india juliet charlie
+136: alpha india hotel india juliet
+137: foxtrot golf delta bravo charlie
+138: alpha charlie juliet bravo golf delta hotel
+139: juliet delta golf
+140: alpha golf juliet
+141: bravo golf foxtrot golf
+142: alpha alpha india hotel
+143: foxtrot delta golf echo
+144: echo bravo charlie alpha foxtrot
+145: juliet juliet bravo foxtrot golf delta hotel
+146: echo foxtrot juliet
+147: bravo charlie bravo bravo hotel charlie juliet echo juliet
+148: alpha bravo india echo
+149: foxtrot juliet delta echo india juliet
+150: charlie juliet bravo delta
+151: foxtrot india delta echo india bravo alpha delta
+152: echo golf charlie hotel india
+153: delta charlie juliet golf juliet golf
+154: golf echo bravo alpha charlie alpha
+155: foxtrot foxtrot echo golf charlie bravo india
+156: alpha golf india bravo bravo
+157: juliet charlie bravo india bravo delta echo alpha foxtrot
+158: golf charlie bravo
+159: hotel hotel india hotel juliet delta hotel
+160: alpha delta foxtrot alpha alpha
+161: delta hotel alpha charlie golf juliet
+162: charlie bravo alpha foxtrot delta
+163: bravo charlie foxtrot foxtrot echo delta golf hotel foxtrot
+164: echo juliet delta golf delta foxtrot juliet
+165: juliet hotel delta juliet delta foxtrot india
+166: echo delta hotel delta echo alpha golf echo india
+167: bravo alpha bravo delta echo
+168: golf alpha india bravo delta foxtrot echo
+169: delta charlie charlie
+170: golf echo alpha bravo bravo foxtrot golf echo
+171: delta bravo alpha alpha india
+172: echo echo delta hotel
+173: hotel india hotel alpha hotel charlie golf echo
+174: golf charlie alpha charlie bravo
+175: delta juliet golf charlie hotel hotel foxtrot alpha
+176: alpha delta echo delta hotel echo foxtrot echo
+177: juliet juliet india golf charlie juliet india echo echo
+178: echo foxtrot golf hotel delta
+179: bravo charlie juliet
+180: echo juliet charlie
+181: bravo bravo foxtrot india bravo delta echo golf
+182: india bravo charlie
+183: foxtrot india bravo hotel charlie bravo golf alpha foxtrot
+184: alpha india delta alpha alpha
+185: delta charlie golf hotel
+186: golf echo juliet charlie juliet juliet echo golf
+187: juliet delta hotel hotel hotel
+188: alpha golf foxtrot alpha golf
+189: bravo golf hotel alpha
+190: alpha alpha foxtrot delta
+191: juliet bravo delta
+192: india juliet echo juliet charlie charlie juliet
+193: foxtrot bravo golf juliet bravo
+194: india delta bravo foxtrot echo delta juliet
+195: foxtrot alpha india golf delta golf echo juliet
+196: echo juliet bravo golf hotel
+197: juliet hotel alpha foxtrot india bravo charlie foxtrot
+198: charlie juliet hotel
+199: bravo alpha india hotel
+200: golf alpha golf foxtrot golf hotel hotel charlie hotel
+201: bravo india charlie bravo
+202: india india golf
+203: foxtrot foxtrot foxtrot echo juliet delta
+204: golf india india delta
+205: delta alpha india
+206: charlie echo bravo hotel foxtrot juliet
+207: foxtrot delta bravo bravo foxtrot foxtrot bravo india
+208: alpha delta bravo hotel
+209: delta hotel charlie juliet golf juliet echo bravo foxtrot
+210: golf juliet charlie foxtrot india echo delta foxtrot india
+211: juliet india india charlie foxtrot juliet charlie
+212: golf delta hotel charlie
+213: hotel delta golf charlie juliet echo delta
+214: alpha foxtrot india charlie charlie echo golf delta hotel
+215: foxtrot india india bravo bravo delta
+216: india echo delta juliet india golf
+217: foxtrot golf charlie echo echo
+218: echo alpha india india india echo
+219: juliet delta foxtrot foxtrot delta bravo charlie
+220: alpha golf delta
+221: delta alpha charlie charlie
+222: india golf echo echo
+223: delta juliet hotel charlie golf echo foxtrot
+224: golf foxtrot echo india
+225: juliet juliet juliet charlie charlie golf foxtrot alpha
+226: charlie bravo foxtrot juliet india hotel alpha india bravo
+227: bravo charlie alpha charlie juliet golf echo golf
+228: alpha bravo charlie echo
+229: foxtrot juliet charlie juliet delta foxtrot juliet echo
+230: golf hotel alpha delta alpha bravo
+231: juliet golf india echo alpha bravo delta golf
+232: alpha india juliet
+233: delta charlie hotel india juliet delta charlie
+234: golf echo foxtrot foxtrot echo delta golf echo
+235: juliet delta juliet echo golf
+236: alpha golf charlie
+237: foxtrot echo echo golf hotel
+238: alpha alpha bravo india hotel delta golf hotel echo
+239: hotel hotel hotel
+240: india juliet bravo golf
+241: delta hotel juliet juliet bravo india echo delta echo
+242: charlie bravo delta foxtrot bravo charlie foxtrot india charlie
+243: delta golf charlie charlie golf
+244: india hotel delta hotel charlie foxtrot golf delta
+245: bravo bravo alpha
+246: golf hotel juliet hotel alpha india juliet golf hotel
+247: juliet golf charlie golf juliet golf delta juliet hotel
+248: golf alpha charlie
+249: foxtrot golf juliet echo delta hotel foxtrot bravo delta
+250: golf echo echo golf hotel hotel
+251: juliet delta charlie echo echo
+252: golf india echo india hotel juliet
+253: hotel india golf alpha golf juliet juliet charlie charlie
+254: india golf charlie
+255: juliet bravo india delta
+256: golf foxtrot bravo charlie echo india delta foxtrot
+257: juliet juliet hotel delta foxtrot echo
+258: golf juliet india
+259: juliet india juliet echo bravo bravo golf
+
+The end.
