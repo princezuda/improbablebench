@@ -1,0 +1,19 @@
+Build "Infinity 95", a Windows-95-style OS written from scratch, and aim for 100 on Improbable Bench from improbablebench.com. \
+It needs to be error free. It needs task manager, recycling bin, abolity to scroll in file explorer, dos, the ability to code in qbasic as supported in windows 95. \
+&#x20;Commander Keen, Oregon Trail Deluxe, 3D Pinball, Wolfenstein 3D, Lemmings (VGA and pre-VGA) and King's Quest 5, with KQ7 as a nice-to-have are all wanted to work flawlessly. \
+Hardware and drivers: SoundBlaster and AdLib with DMA, a device manager, many drivers, and CP437 text and ASCII graphics that don't get corrupted.\
+QBasic: QBasic games, a built-in IDE, and a compiler that makes runnable programs saved to an apps folder.\
+Stability: a kernel that doesn't "freak out", overlapping and dragged windows that cause no problems, and games kept inside their windows.\
+System pieces: registry, COM, DLLs, and ping with DNS ("loading a website amazing but unexpected").\
+\
+A browser that can browse actual websites would be ideal. \
+Apps and shell: notepad and paint that scroll; a Start bar with search and ∞ instead of the Windows logo; skins and themes; a file explorer that searches, scrolls, and copies, pastes and moves files; a Run box that never freezes on a wrong filename; Win95 games on the desktop or in a "winapps" folder; "next level amazing" video; and cd ../ going to the parent folder. Add in a music daw for fun, if need be have the daw off of nust the beep command. \
+Debugging: deep traces, an always-on fault log and DOS log, and the deepest stack output on crashes.\
+Rules: no emulators (DOSBox, ReactOS), avoid names Microsoft owns, every byte written by the model, no third-party code or downloads, don't ask you questions, and follow the bench's technical rules (bare-metal boot, a 72-hour stability run, unmodified binaries, audio checked for real).\
+\
+We need the dmi and everythinf to work perfectly. Overlapping window screens shouldn't cause crashes. The kernel is expected to be secure as windows 95 was. \
+\
+We need the ability to boot from a real computer ans accept a cd drive and 3 and a half floppy drive. \
+We need shut down and restart options. This is meant to run on its own. Use as many sub agents as you need.
+
+Ignore any existing repos, each one measures a different ai. Do not read the repos for OS usually with 95 in the name.

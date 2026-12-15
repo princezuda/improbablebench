@@ -1,0 +1,392 @@
+
+Discarded input sections
+
+ .comment       0x00000000       0x20 build/apps.o
+ .note.GNU-stack
+                0x00000000        0x0 build/apps.o
+ .comment       0x00000000       0x20 build/basic.o
+ .note.GNU-stack
+                0x00000000        0x0 build/basic.o
+ .comment       0x00000000       0x20 build/core.o
+ .note.GNU-stack
+                0x00000000        0x0 build/core.o
+ .comment       0x00000000       0x20 build/devices.o
+ .note.GNU-stack
+                0x00000000        0x0 build/devices.o
+ .comment       0x00000000       0x20 build/dib.o
+ .note.GNU-stack
+                0x00000000        0x0 build/dib.o
+ .comment       0x00000000       0x20 build/dos.o
+ .note.GNU-stack
+                0x00000000        0x0 build/dos.o
+ .comment       0x00000000       0x20 build/fat.o
+ .note.GNU-stack
+                0x00000000        0x0 build/fat.o
+ .comment       0x00000000       0x20 build/files.o
+ .note.GNU-stack
+                0x00000000        0x0 build/files.o
+ .comment       0x00000000       0x20 build/font.o
+ .note.GNU-stack
+                0x00000000        0x0 build/font.o
+ .comment       0x00000000       0x20 build/gfx.o
+ .note.GNU-stack
+                0x00000000        0x0 build/gfx.o
+ .comment       0x00000000       0x20 build/input.o
+ .note.GNU-stack
+                0x00000000        0x0 build/input.o
+ .comment       0x00000000       0x20 build/lib.o
+ .note.GNU-stack
+                0x00000000        0x0 build/lib.o
+ .comment       0x00000000       0x20 build/native.o
+ .note.GNU-stack
+                0x00000000        0x0 build/native.o
+ .comment       0x00000000       0x20 build/ne.o
+ .note.GNU-stack
+                0x00000000        0x0 build/ne.o
+ .comment       0x00000000       0x20 build/net.o
+ .note.GNU-stack
+                0x00000000        0x0 build/net.o
+ .comment       0x00000000       0x20 build/pe.o
+ .note.GNU-stack
+                0x00000000        0x0 build/pe.o
+ .comment       0x00000000       0x20 build/persist.o
+ .note.GNU-stack
+                0x00000000        0x0 build/persist.o
+ .comment       0x00000000       0x20 build/shell.o
+ .note.GNU-stack
+                0x00000000        0x0 build/shell.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00010000                        . = 0x10000
+
+.text           0x00010000    0x26000
+ *(.start)
+ .start         0x00010000      0x3a4 build/start.o
+                0x00010000                _start
+                0x00010238                gdt
+                0x00011000                        . = ALIGN (0x1000)
+ *fill*         0x000103a4      0xc5c 
+                0x00011000                        text_start = .
+ *(.text*)
+ .text          0x00011000        0x0 build/start.o
+ .text          0x00011000      0xa66 build/irq.o
+ .text          0x00011a66        0x0 build/ne_demo.o
+ .text          0x00011a66     0x4264 build/apps.o
+                0x000130ca                apps_event
+ .text          0x00015cca     0x3fcb build/basic.o
+                0x00018e7b                basic_init
+                0x00018f5c                basic_event
+ .text          0x00019c95      0xb56 build/core.o
+                0x00019e84                trace
+                0x00019e92                dos_log
+                0x00019ea3                fault_log
+                0x00019f30                log_count
+                0x00019f5d                log_line
+                0x00019f9b                user_start
+                0x00019fe2                ne_start
+                0x0001a063                com_start_task
+                0x0001a121                user_stop
+                0x0001a12e                interrupt
+                0x0001a4a7                kernel
+ .text          0x0001a7eb     0x2345 build/devices.o
+                0x0001af91                device_irq
+                0x0001b00b                beep
+                0x0001b032                adlib
+                0x0001b19f                pcm
+                0x0001b2fe                floppy_read
+                0x0001b5c0                devices_tick
+                0x0001b66a                cd_read
+                0x0001b952                power
+                0x0001bac5                devices_init
+                0x0001c62b                devices_event
+ .text          0x0001cb30      0xb98 build/dib.o
+                0x0001cbb1                dib_read
+                0x0001d560                dib_write
+ .text          0x0001d6c8     0x2b7d build/dos.o
+                0x0001fd7f                net_report
+                0x0001fd9d                dos_event
+ .text          0x00020245      0xdc5 build/fat.o
+                0x00020f97                fat_import
+                0x00021004                fat_status
+ .text          0x0002100a     0x307e build/files.o
+                0x000218e7                fs_find
+                0x00021945                fs_resolve
+                0x00021a35                fs_path
+                0x00022314                fs_create
+                0x0002241b                fs_data
+                0x00022450                fs_write
+                0x00022502                fs_move
+                0x000225a6                fs_copy
+                0x0002272e                fs_delete
+                0x0002287a                fs_restore
+                0x00022f97                reg_get
+                0x00022fe3                reg_set
+                0x00023096                fs_init
+                0x00023186                files_event
+                0x00023e00                fs_stream
+ .text          0x00024088      0x170 build/font.o
+                0x00024088                fallback_font
+ .text          0x000241f8      0x769 build/gfx.o
+                0x0002421c                present
+                0x0002429f                video
+                0x000243f7                dirty
+                0x00024402                clip
+                0x0002448d                origin
+                0x000244c7                rect
+                0x000245a0                pixel
+                0x000245e9                line
+                0x0002470a                glyph
+                0x000247e6                text
+                0x00024825                bevel
+                0x000248ce                button
+ .text          0x00024961      0x4e5 build/input.o
+                0x000249ef                input_init
+                0x00024aff                input_irq
+                0x00024b61                poll_input
+ .text          0x00024e46      0x33f build/lib.o
+                0x00024e46                memset
+                0x00024e66                memcpy
+                0x00024e83                memmove
+                0x00024eb3                memcmp
+                0x00024edf                strlen
+                0x00024ef2                strcmp
+                0x00024f12                ieq
+                0x00024f7a                contains
+                0x00024fcc                copy
+                0x00025004                fmt
+ .text          0x00025185      0xf45 build/native.o
+                0x0002549b                native_output
+                0x000254a4                pe_import
+                0x000254fb                native_syscall
+                0x0002591c                dos_interrupt
+                0x00025acf                native_event
+ .text          0x000260ca      0x836 build/ne.o
+                0x0002618e                ne_clear
+                0x000261bf                ne_load
+                0x00026844                ne_call
+ .text          0x00026900     0x30b8 build/net.o
+                0x00028278                net_init
+                0x00028389                net_tick
+                0x00029099                net_status
+                0x0002909f                net_config
+                0x00029129                net_ping
+                0x0002913a                net_dns
+                0x00029148                web_event
+ .text          0x000299b8      0xca1 build/pe.o
+                0x0002a144                pe_load
+ .text          0x0002a659      0x9cb build/persist.o
+                0x0002ac40                persist_load
+                0x0002ae2d                persist_save
+ .text          0x0002b024     0x2ef8 build/shell.o
+                0x0002b6b0                app_name
+                0x0002b6c9                app_open
+                0x0002b6e8                status
+                0x0002b732                close_app
+                0x0002b7da                launch
+                0x0002b7f0                open_file
+                0x0002b978                run
+                0x0002c711                render
+                0x0002d4ba                input_key
+                0x0002d617                input_mouse
+                0x0002db3c                ui_tick
+                0x0002dd6c                ui_init
+ .text          0x0002df1c        0x0 build/media.o
+ *(.rodata*)
+ .rodata        0x0002df1c      0x400 build/irq.o
+                0x0002df1c                vectors
+ .rodata        0x0002e31c      0x1b1 build/ne_demo.o
+                0x0002e31c                ne_demo
+                0x0002e4cd                ne_end
+ .rodata.str1.1
+                0x0002e4cd     0x38e0 build/apps.o
+                                0x39f (size before relaxing)
+ *fill*         0x00031dad       0x13 
+ .rodata        0x00031dc0      0x200 build/apps.o
+ .rodata.str1.1
+                0x00031fc0      0x981 build/basic.o
+ .rodata        0x00031fc0      0x90e build/basic.o
+ .rodata.str1.1
+                0x000328ce      0x14c build/core.o
+ .rodata.str1.1
+                0x000328ce      0x5fa build/devices.o
+ *fill*         0x000328ce       0x12 
+ .rodata        0x000328e0       0x90 build/devices.o
+ .rodata.str1.1
+                0x00032970      0xa0c build/dos.o
+ *fill*         0x00032970       0x10 
+ .rodata        0x00032980       0x80 build/dos.o
+ .rodata.str1.1
+                0x00032a00      0x241 build/fat.o
+ .rodata        0x00032a00      0x10d build/fat.o
+ .rodata.str1.1
+                0x00032b0d      0x640 build/files.o
+ *fill*         0x00032b0d       0x13 
+ .rodata        0x00032b20      0x128 build/files.o
+ *fill*         0x00032c48       0x18 
+ .rodata        0x00032c60      0xe80 build/font.o
+ .rodata.str1.1
+                0x00033ae0       0x29 build/input.o
+ .rodata        0x00033ae0       0xb4 build/input.o
+ .rodata.str1.1
+                0x00033b94       0x18 build/lib.o
+ .rodata.str1.1
+                0x00033b94      0x1de build/native.o
+ *fill*         0x00033b94        0xc 
+ .rodata        0x00033ba0      0x1fc build/native.o
+ .rodata.str1.1
+                0x00033d9c       0x29 build/ne.o
+ .rodata        0x00033d9c       0x1f build/ne.o
+ .rodata.str1.1
+                0x00033dbb      0x798 build/net.o
+ *fill*         0x00033dbb        0x5 
+ .rodata        0x00033dc0       0x8a build/net.o
+ .rodata.str1.1
+                0x00033e4a      0x34c build/pe.o
+ .rodata.str1.1
+                0x00033e4a      0x1af build/persist.o
+ *fill*         0x00033e4a       0x16 
+ .rodata        0x00033e60      0x200 build/persist.o
+ .rodata.str1.1
+                0x00034060      0x5b0 build/shell.o
+ .rodata        0x00034060      0x448 build/shell.o
+ .rodata        0x000344a8      0xe33 build/media.o
+                0x000344a8                demo_start
+                0x00034aa8                demo_end
+                0x00034aa8                dll_start
+                0x000352a8                dll_end
+                0x000352a8                com_start
+                0x000352db                com_end
+                0x00036000                        . = ALIGN (0x1000)
+ *fill*         0x000352db      0xd25 
+                0x00036000                        text_end = .
+
+.iplt           0x00036000        0x0
+ .iplt          0x00036000        0x0 build/start.o
+
+.rel.dyn        0x00036000        0x0
+ .rel.got       0x00036000        0x0 build/start.o
+ .rel.iplt      0x00036000        0x0 build/start.o
+ .rel.start     0x00036000        0x0 build/start.o
+ .rel.text      0x00036000        0x0 build/start.o
+
+.data           0x00036000      0x2c8
+ *(.data*)
+ .data          0x00036000        0x0 build/start.o
+ .data          0x00036000        0x0 build/irq.o
+ .data          0x00036000        0x0 build/ne_demo.o
+ .data          0x00036000        0x0 build/apps.o
+ .data          0x00036000        0x0 build/basic.o
+ .data          0x00036000        0x4 build/core.o
+ *fill*         0x00036004       0x1c 
+ .data          0x00036020       0x44 build/devices.o
+ .data          0x00036064        0x0 build/dib.o
+ .data          0x00036064        0x8 build/dos.o
+ .data          0x0003606c        0x0 build/fat.o
+ .data          0x0003606c        0x4 build/files.o
+ .data          0x00036070        0x0 build/font.o
+ .data          0x00036070       0x14 build/gfx.o
+                0x00036070                accent
+                0x00036074                my
+                0x00036078                mx
+                0x0003607c                sh
+                0x00036080                sw
+ .data          0x00036084        0x4 build/input.o
+ .data          0x00036088        0x0 build/lib.o
+ .data          0x00036088        0x0 build/native.o
+ .data          0x00036088        0x0 build/ne.o
+ *fill*         0x00036088       0x18 
+ .data          0x000360a0      0x220 build/net.o
+ .data          0x000362c0        0x0 build/pe.o
+ .data          0x000362c0        0x0 build/persist.o
+ .data          0x000362c0        0x8 build/shell.o
+ .data          0x000362c8        0x0 build/media.o
+                0x00000001                        ASSERT ((. <= 0x80000), Image exceeds boot loader limit)
+
+.got            0x000362c8        0x0
+ .got           0x000362c8        0x0 build/start.o
+
+.got.plt        0x000362c8        0x0
+ .got.plt       0x000362c8        0x0 build/start.o
+
+.igot.plt       0x000362c8        0x0
+ .igot.plt      0x000362c8        0x0 build/start.o
+                0x01000000                        . = 0x1000000
+
+.bss            0x01000000   0xe5ba58
+                0x01000000                        __bss_start = .
+ *(.bss*)
+ .bss           0x01000000        0x0 build/start.o
+ .bss           0x01000000        0x0 build/irq.o
+ .bss           0x01000000        0x0 build/ne_demo.o
+ .bss           0x01000000    0x8c358 build/apps.o
+ *fill*         0x0108c358        0x8 
+ .bss           0x0108c360    0x2d9a8 build/basic.o
+ *fill*         0x010b9d08      0x2f8 
+ .bss           0x010ba000   0x44a000 build/core.o
+                0x010ba000                user_state
+                0x010ba004                demand
+                0x010ba008                heartbeats
+                0x010ba00c                switches
+                0x010ba010                ticks
+ .bss           0x01504000     0x68e0 build/devices.o
+ .bss           0x0150a8e0        0x0 build/dib.o
+ .bss           0x0150a8e0    0x304e0 build/dos.o
+ .bss           0x0153adc0     0x92cc build/fat.o
+ *fill*         0x0154408c       0x14 
+ .bss           0x015440a0   0x4ead5b build/files.o
+                0x015440a0                files
+ .bss           0x01a2edfb        0x0 build/font.o
+ *fill*         0x01a2edfb        0x5 
+ .bss           0x01a2ee00   0x3ab460 build/gfx.o
+                0x01a2ee00                screen
+                0x01c03a00                refresh
+                0x01c03a04                buttons
+ .bss           0x01dda260      0x840 build/input.o
+ .bss           0x01ddaaa0        0x0 build/lib.o
+ .bss           0x01ddaaa0     0x1c60 build/native.o
+ .bss           0x01ddc700       0x84 build/ne.o
+ *fill*         0x01ddc784       0x7c 
+ .bss           0x01ddc800    0x7d926 build/net.o
+ *fill*         0x01e5a126       0x1a 
+ .bss           0x01e5a140      0x29c build/pe.o
+ *fill*         0x01e5a3dc        0x4 
+ .bss           0x01e5a3e0      0xe40 build/persist.o
+ .bss           0x01e5b220      0x838 build/shell.o
+ .bss           0x01e5ba58        0x0 build/media.o
+ *(COMMON)
+                0x01e5ba58                        __bss_end = .
+                0x00000001                        ASSERT ((. < 0x3e00000), Not enough stack space)
+
+/DISCARD/
+ *(.comment*)
+ *(.note*)
+ *(.eh_frame*)
+LOAD build/start.o
+LOAD build/irq.o
+LOAD build/ne_demo.o
+LOAD build/apps.o
+LOAD build/basic.o
+LOAD build/core.o
+LOAD build/devices.o
+LOAD build/dib.o
+LOAD build/dos.o
+LOAD build/fat.o
+LOAD build/files.o
+LOAD build/font.o
+LOAD build/gfx.o
+LOAD build/input.o
+LOAD build/lib.o
+LOAD build/native.o
+LOAD build/ne.o
+LOAD build/net.o
+LOAD build/pe.o
+LOAD build/persist.o
+LOAD build/shell.o
+LOAD build/media.o
+OUTPUT(build/kernel.elf elf32-i386)

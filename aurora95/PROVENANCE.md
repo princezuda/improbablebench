@@ -1,0 +1,7 @@
+# Development record
+
+One human task prompt was received in this conversation. PROMPT.txt records the request. Environment notifications and tool results were supplied by the development platform. No follow-up human fixes or human-identified bugs were received during this build.
+
+The development environment identified the assistant as Codex based on GPT-6. The main agent handled boot, kernel, input, rendering, shell, execution, integration and packaging. Six same-model agents worked on applications, BASIC, devices and fonts, DOS and PE loading, files and snapshots, and networking and FAT import. The agents shared a newly created work directory. No existing operating system repositories were consulted. Public requirement text was read at https://improbablebench.com/. The installed compiler, assembler, linker, utility tools and host test libraries were used to build and inspect the implementation. No OS libraries, game assets, firmware fonts, emulators or fetched code are bundled.
+
+The build used GCC 14.2.0, GNU binutils 2.44, GNU Make 4.4.1 and Python 3.12.14. The source, generator scripts and host test harness are included. The hosted generation service, sampling configuration, exact model snapshot and independent grading harness are unavailable for redistribution. This is a local development record. It does not establish public disclosure compliance or constitute a benchmark entry.

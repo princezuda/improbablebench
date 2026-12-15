@@ -1,0 +1,31 @@
+set -e; for t in tests/*.sh; do echo "$t"; sh "$t"; done
+tests/apps.sh
+Apps: Notes, Paint/BMP, Pulse scheduling, 150 Relay stages, Aurora and client clipping passed
+tests/basic.sh
+BASIC compiler, programs, IDE, loader and malformed-input tests passed
+tests/desktop.sh
+Desktop: 800x600 + 640x480, focus, overlap, 384 drags, Run recovery, file search/scroll/move/restore, DOS, Notes and BASIC passed
+tests/devices.sh
+Devices passed CP437, DMI, ACPI S5, bounds, timer wrap and 24000 malformed input cases.
+tests/dos.sh
+DOS passed filesystem, command editor, registry, batch, logging and redraw tests
+tests/fat.sh
+FAT16/FAT32 + VFAT import passed (native synthetic sector fixtures).
+tests/files.sh
+Files passed paths, tree edits, 25000 UI events, FAT12 and ISO imports, 10000 malformed sectors, persistence and interrupted saves.
+tests/input.sh
+PS/2 keyboard translation, dual modifiers, pointer signs and wheel packets passed
+tests/native.sh
+Native program services passed pointer bounds, COM allocator, VM86 interrupts, MZ fixups and malformed input
+tests/ne.sh
+NE16 fixed segment layout, imports, far pointers, dispatch and truncated image checks passed
+tests/net.sh
+Network checks passed (native packet fixtures, no device or network access).
+tests/pe.sh
+PE32 mapping, DLL binding, relocation and invalid image checks passed
+tests/schedule.sh
+Scheduler passed idle fallback, wakeup, rollover and 3 million contended decisions
+tests/serial.sh
+Serial analyzer accepted generated counters and rejected gaps and missing markers
+python3 tests/image.py
+BIOS signatures, payloads, disk ranges, El Torito, GDT, PE assets and ELF link verified

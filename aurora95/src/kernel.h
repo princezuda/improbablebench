@@ -1,0 +1,31 @@
+#pragma once
+#include "os.h"
+typedef struct {u32 gs,fs,es,ds,edi,esi,ebp,esp,ebx,edx,ecx,eax,num,err,ip,cs,flags,user_sp,ss;} Frame;
+extern int sw,sh,mx,my,buttons;
+extern u32 screen[600][800];
+extern int refresh;
+void video(void);
+void present(void);
+void origin(int x,int y,int w,int h);
+void ui_init(void);
+void ui_tick(void);
+void input_key(int k,int mods);
+void input_mouse(int x,int y,int mask,int wheel);
+void render(void);
+void native_event(EVENT_ARGS);
+void native_syscall(Frame*);
+int user_start(u32 ip);
+void user_stop(int reason);
+extern volatile int user_state;
+void input_init(void);
+void input_irq(void);
+void poll_input(void);
+void fault_log(const char*s);
+extern volatile u32 switches,heartbeats,demand;
+int com_start_task(u16 cs,u16 ip,u16 ss,u16 sp);
+int dos_interrupt(Frame*f);
+int ne_load(const u8*file,u32 bytes);
+int ne_call(Frame*f);
+void ne_clear(void);
+void native_output(const char*s);
+int ne_start(u16 cs,u16 ip,u16 ds,u16 ss,u16 sp);
